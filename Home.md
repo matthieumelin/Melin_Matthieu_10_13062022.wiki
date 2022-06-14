@@ -16,6 +16,7 @@ Deux types d'utilisateurs sont possibles, enseignants ou apprenants, les utilisa
 
 # Stack technique
 Une première proposition de stack est à prévoir avec le client en fonction du budget et des exigences.
+
 Voici les stacks recommandés.
 
 **Front end** : Une application React.js avec du TypeScript/ReScript pour un code plus fiable et maintenable. Possibilité de créer dans le futur une application mobile avec l'aide de React native, pour le CSS l'utilisation de module [Styled-Components](https://styled-components.com), une utilisation des librairies comme Tailwind CSS / Material UI ou bien Redux peut être possiblement utilisée pour être plus efficace.
