@@ -52,3 +52,6 @@ Etant sur la modale de création d'événement
 Quand je remplis les champs obligatoires du formulaire, j'ajoute les adresses mails / identifiants des étudiants à inviter dans le champ "Invitations", et que je clique sur le bouton de confirmation
 
 Alors la modale d'invitation se ferme, et l'événement apparait à la date prévue avec les invités
+
+# Diagramme cas d'usage
+![Diagramme cas d'usage de la page calendrier](https://i.ibb.co/G05MNnT/Activity-diagram-Calendar-drawio.png)
