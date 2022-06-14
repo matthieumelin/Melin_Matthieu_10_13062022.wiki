@@ -42,6 +42,13 @@ Alors le modale de création d'événement s'ouvrant par dessus la page de calen
 ## En tant qu'utilisateur, je veux supprimer un événement :
 Etant sur la page calendrier
 
-Quand je clique sur l'icone fermer d'un événement et que je confirme
+Quand je clique sur l'icone fermer d'un événement une modale de confirmation s'ouvre et que je confirme
 
-Alors je suis de retour sur le calendrier, et l'événement a disparu
+Alors le modale de confirmation se fermer, et l'événement a disparu
+
+## En tant qu'enseignant, je veux inviter des personnes à un événement
+Etant sur la modale de création d'événement
+
+Quand je remplis les champs obligatoires du formulaire, j'ajoute les adresses mails / identifiants des étudiants à inviter dans le champ "Invitations", et que je clique sur le bouton de confirmation
+
+Alors la modale d'invitation se ferme, et l'événement apparait à la date prévue avec les invités
