@@ -1,9 +1,9 @@
 # Learn@Home
-Learn@Home est une application qui met en relation des enfants en difficulté scolaire avec des enseignants bénévoles. Projet 10 de la formation d'OpenClassRooms (Développeur d'application - JavaScript React) dans lequel je dois me mettre dans la peau du chef de projet et définir les besoins de l'application.
+Learn@Home est une application qui met en relation des enfants en difficulté scolaire avec des enseignants bénévoles. Projet 10 de la formation d'OpenClassRooms ([Développeur d'application - JavaScript React](https://openclassrooms.com/fr/paths/516-developpeur-dapplication-javascript-react)) dans lequel je dois me mettre dans la peau du chef de projet et définir les besoins de l'application.
 
 À partir des besoins du client, définis lors d'une première réunion, j'ai créé une documentation GitHub contenant pour chaque page de l'application : l'objectif de la page, les questions que je dois préciser avec le client, les composants essentiels qui doivent être développés, des user stories et un diagramme de cas d'usage.
 
-J'ai également réalisé avec Figma une première ébauche d'une maquette dynamique. Enfin, j'ai commencé à remplir un projet GitHub (Kanban) avec les principales tâches à réaliser.
+J'ai également réalisé avec [Figma](https://www.figma.com) une première ébauche d'une maquette dynamique. Enfin, j'ai commencé à remplir un [projet GitHub (Kanban)](https://github.com/matthieumelin/Melin_Matthieu_10_13062022/projects/1) avec les principales tâches à réaliser.
 
 **Liens utiles :**
 - [Répo GitHub](https://github.com/matthieumelin/Melin_Matthieu_10_13062022)
@@ -19,8 +19,8 @@ Une première proposition de stack est à prévoir avec le client en fonction du
 
 Voici les stacks recommandés.
 
-**Front end** : Une application React.js avec du TypeScript/ReScript pour un code plus fiable et maintenable. Possibilité de créer dans le futur une application mobile avec l'aide de React native, pour le CSS l'utilisation de module [Styled-Components](https://styled-components.com), une utilisation des librairies comme Tailwind CSS / Material UI ou bien Redux peut être possiblement utilisée pour être plus efficace.
-GraphQL pour communiquer avec le Back end sans fetch toute l'API et typer statiquement les requêtes.
+**Front end** : Une application React.js avec du [TypeScript](https://www.typescriptlang.org)/[ReScript](https://rescript-lang.org) pour un code plus fiable et maintenable. Possibilité de créer dans le futur une application mobile avec l'aide de [React Native](https://reactnative.dev), pour le CSS l'utilisation de module [Styled-Components](https://styled-components.com), une utilisation des librairies comme [Tailwind CSS](https://tailwindcss.com) / [Material UI](https://mui.com) peut être possiblement utilisée pour être plus efficace.
+[GraphQL](https://graphql.org) pour communiquer avec le Back end sans fetch toute l'API et typer statiquement les requêtes.
 
 **Database** : Si des relations entre les différentes tables doivent être faite une utilisation simple de MySQL peut-être envisager, sinon PostgreSQL peut aussi très bien faire l'affaire, car il cette stack est plus puissante et gère aussi bien le relationnel que MySQL, mais en utilisant l'orienté objet.
 Sinon une utilisation de MongoDB qui est du NoSQL (désigne une famille de systèmes de gestion de base de données qui s'écarte du paradigme classique des bases relationnelles) peut être envisager si aucunes relations entre les tables n'est faites.
