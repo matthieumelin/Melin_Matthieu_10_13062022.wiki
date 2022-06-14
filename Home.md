@@ -21,7 +21,7 @@ Une première proposition de stack est à prévoir avec le client en fonction du
 
 Voici les stacks recommandés.
 
-**Front end** : Une application React.js avec du [TypeScript](https://www.typescriptlang.org)/[ReScript](https://rescript-lang.org) pour un code plus fiable et maintenable. Possibilité de créer dans le futur une application mobile avec l'aide de [React Native](https://reactnative.dev), pour le CSS l'utilisation de module [Styled-Components](https://styled-components.com), une utilisation des librairies comme [Tailwind CSS](https://tailwindcss.com) / [Material UI](https://mui.com) peut être possiblement utilisée pour être plus efficace.
+**Front end** : Une application React.js avec du [TypeScript](https://www.typescriptlang.org)/[ReScript](https://rescript-lang.org) pour un code plus fiable et maintenable. Possibilité de créer dans le futur une application mobile avec l'aide de [React Native](https://reactnative.dev), pour le CSS l'utilisation du module [Styled-Components](https://styled-components.com), une utilisation des librairies comme [Tailwind CSS](https://tailwindcss.com) / [Material UI](https://mui.com) peut être possiblement utilisée pour être plus efficace.
 [GraphQL](https://graphql.org) pour communiquer avec le Back end sans fetch toute l'API et typer statiquement les requêtes.
 
 **Database** : Si des relations entre les différentes tables doivent être faite une utilisation simple de [MySQL](https://www.mysql.com/fr/) peut-être envisager, sinon [PostgreSQL](https://www.postgresql.org) peut aussi très bien faire l'affaire, car cette stack est plus puissante et gère aussi bien le relationnel mais en utilisant l'orienté objet.
