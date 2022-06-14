@@ -10,7 +10,7 @@ Page de calendrier, sur laquelle s'affichent les différents événements, rende
 - Le calendrier + la navigation du calendrier
 - Les événements du calendrier
 - La modale de création d'événement
-- Sidebar pour la navigation entre les pages
+- Une sidebar globale pour la navigation entre les pages
 
 # User stories
 ## En tant qu'utilisateur, je veux lire mes événements du mois :
