@@ -48,4 +48,4 @@ Quand je clique sur l'icone poubelle d'une tâche et que je confirme
 Alors je suis de retour sur la page des tâches, et la tâche a disparue
 
 # Diagramme cas d'usage
-![Diagramme cas d'usage de la page tableau de bord](https://i.ibb.co/6HTWfRr/Activity-diagram-Dashboard-drawio.png)
+![Diagramme cas d'usage de la page tâches](https://i.ibb.co/QpL9SkN/Activity-diagram-Tasks-drawio.png)
