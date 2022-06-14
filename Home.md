@@ -14,7 +14,7 @@ J'ai également réalisé avec [Figma](https://www.figma.com) une première éba
 L'application se compose de d'une page de connexion menant à un tableau de bord. Une sidebar de navigation permettant de naviguer entre les différentes pages, tel que le tableau de bord, le calendrier, la liste des tâches et la messagerie instantanée.
 Deux types d'utilisateurs sont possibles, enseignants ou apprenants, les utilisateurs non enregistrés n'ont aucun accès à l'ensemble de l'application hormis la page de connexion, d'inscription, changement de mot de passe / mot de passe oublié.
 
-![Schéma de l'application](https://i.ibb.co/Q9yBLsg/Sch-ma-d-application-Learn-Home-drawio.png)
+![Schéma de l'application](https://i.ibb.co/ww9391Y/Sch-ma-d-application-Learn-Home-drawio-1.png)
 
 # Stack technique
 Une première proposition de stack est à prévoir avec le client en fonction du budget et des exigences.
