@@ -5,6 +5,10 @@ Learn@Home est une application qui met en relation des enfants en difficulté sc
 
 J'ai également réalisé avec [Figma](https://www.figma.com) une première ébauche d'une maquette dynamique. Enfin, j'ai commencé à remplir un [projet GitHub (Kanban)](https://github.com/matthieumelin/Melin_Matthieu_10_13062022/projects/1) avec les principales tâches à réaliser.
 
+**Documentation :**
+- [Home (organisation application et stack technique)](https://github.com/matthieumelin/Melin_Matthieu_10_13062022/wiki)
+- Pages de l'application : [Connexion](https://github.com/matthieumelin/Melin_Matthieu_10_13062022/wiki/Page-de-connexion) | [Tableau de bord](https://github.com/matthieumelin/Melin_Matthieu_10_13062022/wiki/Page-tableau-de-bord) | [Tâches](https://github.com/matthieumelin/Melin_Matthieu_10_13062022/wiki/Page-tâches) | [Chat](https://github.com/matthieumelin/Melin_Matthieu_10_13062022/wiki/Page-chat) | [Calendrier](https://github.com/matthieumelin/Melin_Matthieu_10_13062022/wiki/Page-calendrier)
+
 **Liens utiles :**
 - [Répo GitHub](https://github.com/matthieumelin/Melin_Matthieu_10_13062022)
 - [Maquette Figma](https://www.figma.com/file/n3uhcyboNdRjqeDfaNMPHw/Learn%40Home?node-id=0%3A1)
