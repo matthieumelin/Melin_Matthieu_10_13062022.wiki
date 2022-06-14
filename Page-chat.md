@@ -56,3 +56,6 @@ Etant sur la conversation
 Quand je clique sur la poubelle à droite de son nom et que je confirme
 
 Alors une modale de confirmation s'ouvre et que je confirme, le contact et la conversation disparaissent
+
+# Diagramme cas d'usage
+![Diagramme cas d'usage de la page chat](https://i.ibb.co/x36fj8S/Activity-diagram-Chat-drawio.png)
