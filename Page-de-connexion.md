@@ -69,4 +69,4 @@ Quand je remplis correctement les champs et que je clique sur le bouton de confi
 Alors je vois sur mon écran que mon changement de mot de passe a bien été pris en compte, et je suis de retour sur la page de connexion.
 
 # Diagramme cas d'usage
-![Diagramme cas d'usage de la page connexion](https://i.ibb.co/Wsgk9G7/Activity-diagram-Chat-drawio.png)
+![Diagramme cas d'usage de la page connexion](https://i.ibb.co/djHH6f0/Activity-diagram-Connection-drawio.png)
