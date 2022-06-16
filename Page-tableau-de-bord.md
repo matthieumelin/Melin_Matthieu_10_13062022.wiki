@@ -51,4 +51,4 @@ Quand je clique sur le lien cliquable "Messages" dans la sidebar ou sur la notif
 Alors j'arrive sur la page "Messages" avec tout les conversations.
 
 # Diagramme cas d'usage
-![Diagramme cas d'usage de la page tableau de bord](https://i.ibb.co/6HTWfRr/Activity-diagram-Dashboard-drawio.png)
+![Diagramme cas d'usage de la page tableau de bord](https://i.ibb.co/G9PvFXG/Activity-diagram-Dashboard-drawio.png)
