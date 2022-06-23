@@ -54,4 +54,4 @@ Quand je remplis les champs obligatoires du formulaire, j'ajoute les adresses ma
 Alors la modale d'invitation se ferme, et l'événement apparait à la date prévue avec les invités
 
 # Diagramme cas d'usage
-![Diagramme cas d'usage de la page calendrier](https://i.gyazo.com/4bedb3963ad9f8f4dfc81da758725e2f.png)
+![Diagramme cas d'usage de la page calendrier](https://i.gyazo.com/39175e8d4916cac4f2e82f6d15bc1e1f.png)
