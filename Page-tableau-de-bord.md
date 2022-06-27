@@ -2,6 +2,9 @@
 
 Permettre aux utilisateurs d'avoir un aperçu général des prochaines tâches, des prochains événements, des messages non-lus... Et lui permet de naviguer vers ces pages.
 
+**Questions au client** : 
+- Possibilité de modifier son profil ?
+
 **Composants à développer** : 
 - Toast de notification de messages non-lus
 - Prochaines tâches à réaliser / corriger
